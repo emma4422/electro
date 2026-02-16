@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELECTRO - Modern Electronics Store</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <div class="nav-logo">
+                <a href="#">
+                    <i class="ph-fill ph-lightning logo-icon"></i>
+                    ELECTRO
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#category">Category</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="nav-icon-btn"><i class="ph ph-magnifying-glass"></i></button>
+                <button class="nav-icon-btn"><i class="ph ph-heart"></i></button>
+                <button class="nav-icon-btn cart-btn">
+                    <i class="ph ph-shopping-bag"></i>
+                    <span class="cart-counter">0</span>
+                </button>
+            </div>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section 2: Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <span class="badge"><i class="ph ph-record"></i> Top Products Of The Month</span>
+                    <h1 class="hero-title">Micropack MHP Headphone Black</h1>
+                    <p class="hero-description">
+                        The Micropack Headphone offers a stereo PC headset with volume control, a flexible mic arm, and
+                        an adjustable headband.
+                    </p>
+                    <button class="btn btn-primary">Shop Now <i class="ph ph-arrow-right"></i></button>
+                    <div class="scroll-indicator">
+                        <div class="mouse">
+                            <div class="wheel"></div>
+                        </div>
+                        <p>Scroll Down</p>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper reveal">
+                    <div class="hero-bg-shapes">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                    </div>
+                    <img src="https://images.pexels.com/photos/3394651/pexels-photo-3394651.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                        alt="Headphone" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Services Bar (New) -->
+        <section class="services section">
+            <div class="container">
+                <div class="services-grid">
+                    <div class="service-item reveal">
+                        <i class="ph ph-truck service-icon"></i>
+                        <div class="service-info">
+                            <h4>Free Shipping</h4>
+                            <p>On all orders over $99</p>
+                        </div>
+                    </div>
+                    <div class="service-item reveal">
+                        <i class="ph ph-shield-check service-icon"></i>
+                        <div class="service-info">
+                            <h4>Secure Payment</h4>
+                            <p>100% secure payment</p>
+                        </div>
+                    </div>
+                    <div class="service-item reveal">
+                        <i class="ph ph-chats service-icon"></i>
+                        <div class="service-info">
+                            <h4>24/7 Support</h4>
+                            <p>Dedicated support</p>
+                        </div>
+                    </div>
+                    <div class="service-item reveal">
+                        <i class="ph ph-arrow-counter-clockwise service-icon"></i>
+                        <div class="service-info">
+                            <h4>Money Back</h4>
+                            <p>30 days guarantee</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Browse by Category -->
+        <section class="category section" id="category">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Browse by Category</h2>
+                    <div class="slider-controls">
+                        <button class="slider-btn prev-btn"><i class="ph ph-caret-left"></i></button>
+                        <button class="slider-btn next-btn"><i class="ph ph-caret-right"></i></button>
+                    </div>
+                </div>
+                <div class="category-slider-wrapper">
+                    <div class="category-slider">
+                        <div class="category-card reveal">
+                            <div class="category-icon"><i class="ph ph-laptop"></i></div>
+                            <h3 class="category-name">Laptop</h3>
+                        </div>
+                        <div class="category-card reveal">
+                            <div class="category-icon"><i class="ph ph-device-mobile"></i></div>
+                            <h3 class="category-name">Phone</h3>
+                        </div>
+                        <div class="category-card reveal">
+                            <div class="category-icon"><i class="ph ph-watch"></i></div>
+                            <h3 class="category-name">Watch</h3>
+                        </div>
+                        <div class="category-card reveal">
+                            <div class="category-icon"><i class="ph ph-camera"></i></div>
+                            <h3 class="category-name">Camera</h3>
+                        </div>
+                        <div class="category-card reveal">
+                            <div class="category-icon"><i class="ph ph-headphones"></i></div>
+                            <h3 class="category-name">Headphone</h3>
+                        </div>
+                        <div class="category-card reveal">
+                            <div class="category-icon"><i class="ph ph-game-controller"></i></div>
+                            <h3 class="category-name">Video Game</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Featured Products -->
+        <section class="products section" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Products</h2>
+                    <a href="#" class="btn btn-outline">View All Products <i class="ph ph-arrow-right"></i></a>
+                </div>
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card reveal">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/2115256/pexels-photo-2115256.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Mouse">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View"><i class="ph ph-eye"></i></button>
+                                <button class="action-btn" title="Add to Wishlist"><i class="ph ph-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">ASUS W100 Optical Wireless Mouse</h3>
+                            <div class="product-rating">
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star text-muted"></i>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="product-price">$129.00</span>
+                                <button class="btn btn-sm btn-primary" onclick="addToCart()">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card reveal">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/3587478/pexels-photo-3587478.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Headset">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View"><i class="ph ph-eye"></i></button>
+                                <button class="action-btn" title="Add to Wishlist"><i class="ph ph-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Logitech H200 STEREO Headset</h3>
+                            <div class="product-rating">
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="product-price">$349.00</span>
+                                <button class="btn btn-sm btn-primary" onclick="addToCart()">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card reveal">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/90946/pexels-photo-90946.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Camera">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View"><i class="ph ph-eye"></i></button>
+                                <button class="action-btn" title="Add to Wishlist"><i class="ph ph-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fujifilm X99 Mirrorless Digital Camera</h3>
+                            <div class="product-rating">
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star text-muted"></i>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="product-price">$239.00</span>
+                                <button class="btn btn-sm btn-primary" onclick="addToCart()">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card reveal">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/1649771/pexels-photo-1649771.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Headphone">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View"><i class="ph ph-eye"></i></button>
+                                <button class="action-btn" title="Add to Wishlist"><i class="ph ph-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Asus M220 Gaming Headphone</h3>
+                            <div class="product-rating">
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star text-muted"></i>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="product-price">$249.00</span>
+                                <button class="btn btn-sm btn-primary" onclick="addToCart()">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Section 5: New Arrivals -->
+            <section class="new-arrivals section" id="about">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">New Arrivals</h2>
+                        <a href="#" class="btn btn-outline">View All Products <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                    <div class="arrivals-grid">
+                        <div class="arrival-large reveal">
+                            <div class="arrival-large-content">
+                                <h3 class="arrival-subtitle">Samsung Galaxy Note20</h3>
+                                <h2 class="arrival-main-title">Ultra 5G</h2>
+                                <button class="btn btn-primary">Shop Now <i class="ph ph-arrow-right"></i></button>
+                            </div>
+                            <div class="arrival-large-img">
+                                <img src="https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg"
+                                    alt="Galaxy Note20">
+                            </div>
+                        </div>
+                        <div class="arrival-list">
+                            <!-- Mini Card 1 -->
+                            <div class="arrival-mini-card reveal">
+                                <div class="arrival-mini-img">
+                                    <img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=300"
+                                        alt="Watch">
+                                </div>
+                                <div class="arrival-mini-info">
+                                    <h4 class="product-name">Olevs Fashion Waterproof Watch For Men</h4>
+                                    <div class="product-rating">
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                    </div>
+                                    <span class="product-price">$379.00</span>
+                                </div>
+                            </div>
+                            <!-- Mini Card 2 -->
+                            <div class="arrival-mini-card reveal">
+                                <div class="arrival-mini-img">
+                                    <img src="https://images.pexels.com/photos/205926/pexels-photo-205926.jpeg?auto=compress&cs=tinysrgb&w=300"
+                                        alt="Headphone">
+                                </div>
+                                <div class="arrival-mini-info">
+                                    <h4 class="product-name">Logitech G332 Gaming Headphone</h4>
+                                    <div class="product-rating">
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star text-muted"></i>
+                                    </div>
+                                    <span class="product-price">$399.00</span>
+                                </div>
+                            </div>
+                            <!-- Mini Card 3 -->
+                            <div class="arrival-mini-card reveal">
+                                <div class="arrival-mini-img">
+                                    <img src="https://images.pexels.com/photos/577769/pexels-photo-577769.jpeg?auto=compress&cs=tinysrgb&w=300"
+                                        alt="Headset">
+                                </div>
+                                <div class="arrival-mini-info">
+                                    <h4 class="product-name">Asus TUF Gaming H70 Lite Gaming Headset</h4>
+                                    <div class="product-rating">
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star"></i>
+                                        <i class="ph-fill ph-star text-muted"></i>
+                                    </div>
+                                    <span class="product-price">$549.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 6: Promotional Banner -->
+            <section class="promo-banner section">
+                <div class="container reveal">
+                    <div class="promo-content">
+                        <span class="badge"><i class="ph ph-tag"></i> Weekend Discount</span>
+                        <h2 class="promo-title">Great Deals On Electronics</h2>
+                        <p class="promo-description">Get up to 50% off on selected items this weekend only. Don't miss
+                            out!</p>
+                        <button class="btn btn-primary">Grab Deal Now <i class="ph ph-arrow-right"></i></button>
+
+                        <div class="promo-bg-shapes">
+                            <div class="shape promo-shape-1"></div>
+                            <div class="shape promo-shape-2"></div>
+                        </div>
+                    </div>
+                    <div class="promo-image">
+                        <img src="https://images.pexels.com/photos/3394651/pexels-photo-3394651.jpeg?auto=compress&cs=tinysrgb&w=600"
+                            alt="Promo">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 8: Flash Sale (New) -->
+            <section class="flash-sale section" id="flash-sale">
+                <div class="container">
+                    <div class="flash-sale-header reveal">
+                        <div class="flash-text">
+                            <h2 class="section-title">Flash Sale</h2>
+                            <div class="countdown" id="countdown">
+                                <div class="time-box">
+                                    <span id="hours">00</span>
+                                    <small>Hours</small>
+                                </div>
+                                <span>:</span>
+                                <div class="time-box">
+                                    <span id="minutes">00</span>
+                                    <small>Min</small>
+                                </div>
+                                <span>:</span>
+                                <div class="time-box">
+                                    <span id="seconds">00</span>
+                                    <small>Sec</small>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary">View All Deals <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                    <div class="flash-grid">
+                        <!-- Product 1 -->
+                        <div class="product-card reveal">
+                            <div class="badge-sale">-30%</div>
+                            <div class="product-image">
+                                <img src="https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Flash Sale Speaker">
+                                <div class="product-actions">
+                                    <button class="action-btn"><i class="ph ph-eye"></i></button>
+                                    <button class="action-btn"><i class="ph ph-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">JBL Portable Bluetooth Speaker</h3>
+                                <div class="product-rating">
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                </div>
+                                <div class="product-bottom">
+                                    <div class="price-box">
+                                        <span class="product-price">$89.00</span>
+                                        <span class="old-price">$129.00</span>
+                                    </div>
+                                    <button class="btn btn-sm btn-primary">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 2 -->
+                        <div class="product-card reveal">
+                            <div class="badge-sale">-25%</div>
+                            <div class="product-image">
+                                <img src="https://images.pexels.com/photos/788946/pexels-photo-788946.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Flash Sale iPhone">
+                                <div class="product-actions">
+                                    <button class="action-btn"><i class="ph ph-eye"></i></button>
+                                    <button class="action-btn"><i class="ph ph-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Apple iPhone 13 Pro Max</h3>
+                                <div class="product-rating">
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star-half"></i>
+                                </div>
+                                <div class="product-bottom">
+                                    <div class="price-box">
+                                        <span class="product-price">$999.00</span>
+                                        <span class="old-price">$1299.00</span>
+                                    </div>
+                                    <button class="btn btn-sm btn-primary">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 9: Shop by Brand (New) -->
+            <section class="brands section">
+                <div class="container">
+                    <h2 class="section-title text-center">Shop by Brand</h2>
+                    <div class="brands-grid reveal">
+                        <div class="brand-item"><i class="ph-fill ph-apple-logo"></i></div>
+                        <div class="brand-item"><i class="ph-fill ph-android-logo"></i></div>
+                        <div class="brand-item"><i class="ph-fill ph-google-logo"></i></div>
+                        <div class="brand-item"><i class="ph-fill ph-microsoft-logo"></i></div>
+                        <div class="brand-item"><i class="ph-fill ph-amazon-logo"></i></div>
+                        <div class="brand-item"><i class="ph-fill ph-spotify-logo"></i></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 10: Best Sellers (New) -->
+            <section class="best-sellers section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Best Sellers</h2>
+                        <div class="tabs">
+                            <button class="tab-btn active">All</button>
+                            <button class="tab-btn">Smartphones</button>
+                            <button class="tab-btn">Laptops</button>
+                            <button class="tab-btn">Cameras</button>
+                        </div>
+                    </div>
+                    <!-- Reusing flash-grid class for grid layout but standard product cards -->
+                    <div class="products-grid reveal">
+                        <!-- Product 1 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://images.pexels.com/photos/1294886/pexels-photo-1294886.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Camera Lens">
+                                <div class="product-actions">
+                                    <button class="action-btn"><i class="ph ph-eye"></i></button>
+                                    <button class="action-btn"><i class="ph ph-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Canon 50mm Lens</h3>
+                                <div class="product-rating">
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                </div>
+                                <div class="product-bottom">
+                                    <span class="product-price">$150.00</span>
+                                    <button class="btn btn-sm btn-primary">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 2 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://images.pexels.com/photos/5429094/pexels-photo-5429094.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Tablet">
+                                <div class="product-actions">
+                                    <button class="action-btn"><i class="ph ph-eye"></i></button>
+                                    <button class="action-btn"><i class="ph ph-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Samsung Galaxy Tab S7</h3>
+                                <div class="product-rating">
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                </div>
+                                <div class="product-bottom">
+                                    <span class="product-price">$650.00</span>
+                                    <button class="btn btn-sm btn-primary">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 3 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://images.pexels.com/photos/400678/pexels-photo-400678.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Apple Watch">
+                                <div class="product-actions">
+                                    <button class="action-btn"><i class="ph ph-eye"></i></button>
+                                    <button class="action-btn"><i class="ph ph-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">Apple Watch Series 7</h3>
+                                <div class="product-rating">
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star-half"></i>
+                                </div>
+                                <div class="product-bottom">
+                                    <span class="product-price">$399.00</span>
+                                    <button class="btn btn-sm btn-primary">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 4 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://images.pexels.com/photos/5082570/pexels-photo-5082570.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Drone">
+                                <div class="product-actions">
+                                    <button class="action-btn"><i class="ph ph-eye"></i></button>
+                                    <button class="action-btn"><i class="ph ph-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">DJI Mini 2 Drone</h3>
+                                <div class="product-rating">
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                </div>
+                                <div class="product-bottom">
+                                    <span class="product-price">$449.00</span>
+                                    <button class="btn btn-sm btn-primary">Add To Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 11: Deal of the Day (New) -->
+            <section class="deal-day section">
+                <div class="container reveal">
+                    <div class="deal-grid">
+                        <div class="deal-image">
+                            <img src="https://images.pexels.com/photos/1037993/pexels-photo-1037993.jpeg?auto=compress&cs=tinysrgb&w=800"
+                                alt="Deal Product">
+                        </div>
+                        <div class="deal-content">
+                            <span class="badge">Deal of the Day</span>
+                            <h2 class="deal-title">Logitech G Pro X Wireless Gaming Headset</h2>
+                            <p class="deal-desc">Experience advanced audio technology and endurance materials. Pro-G
+                                50mm drivers and Blue VO!CE technology.</p>
+                            <div class="deal-price-box">
+                                <span class="deal-price">$199.99</span>
+                                <span class="deal-old-price">$249.99</span>
+                            </div>
+                            <ul class="deal-features">
+                                <li><i class="ph-fill ph-check-circle"></i> Memory Foam Ear Pads</li>
+                                <li><i class="ph-fill ph-check-circle"></i> Premium Steel Headband</li>
+                                <li><i class="ph-fill ph-check-circle"></i> Blue VO!CE Mic Technology</li>
+                            </ul>
+                            <button class="btn btn-primary">Shop Now <i class="ph ph-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 12: Tech Blog (New) -->
+            <section class="blog section" id="blog">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Latest Tech News</h2>
+                        <a href="#" class="btn btn-outline">Read Blog <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                    <div class="blog-grid reveal">
+                        <!-- Blog 1 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://images.pexels.com/photos/5053846/pexels-photo-5053846.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Blog 1">
+                            </div>
+                            <div class="blog-content">
+                                <div class="blog-meta">
+                                    <span><i class="ph ph-calendar"></i> Oct 24, 2026</span>
+                                    <span><i class="ph ph-user"></i> Admin</span>
+                                </div>
+                                <h3 class="blog-title">The Future of VR Gaming</h3>
+                                <p class="blog-excerpt">Virtual reality is transforming the way we play. Discover the
+                                    latest trends in VR technology...</p>
+                                <a href="#" class="read-more">Read More <i class="ph ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- Blog 2 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Blog 2">
+                            </div>
+                            <div class="blog-content">
+                                <div class="blog-meta">
+                                    <span><i class="ph ph-calendar"></i> Oct 22, 2026</span>
+                                    <span><i class="ph ph-user"></i> Editor</span>
+                                </div>
+                                <h3 class="blog-title">Top 10 Smartphones of 2026</h3>
+                                <p class="blog-excerpt">Our comprehensive review of the best smartphones launched this
+                                    year. Which one is right for you?...</p>
+                                <a href="#" class="read-more">Read More <i class="ph ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- Blog 3 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Blog 3">
+                            </div>
+                            <div class="blog-content">
+                                <div class="blog-meta">
+                                    <span><i class="ph ph-calendar"></i> Oct 20, 2026</span>
+                                    <span><i class="ph ph-user"></i> TechGuru</span>
+                                </div>
+                                <h3 class="blog-title">Choosing the Right Laptop</h3>
+                                <p class="blog-excerpt">A guide to understanding specs, performance, and portability
+                                    when selecting your next laptop...</p>
+                                <a href="#" class="read-more">Read More <i class="ph ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 13: Testimonials (New) -->
+            <section class="testimonials section">
+                <div class="container">
+                    <h2 class="section-title text-center">What Our Customers Say</h2>
+                    <div class="testimonials-grid reveal">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Amazing quality and fast shipping! The headphones I bought are
+                                absolutely perfect. Will definitely shop here again."</p>
+                            <div class="user-info">
+                                <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=150"
+                                    alt="User 1">
+                                <div>
+                                    <h4>John Doe</h4>
+                                    <small>Verified Buyer</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Best electronics store online. The customer service team was
+                                super helpful when I had questions about which laptop to get."</p>
+                            <div class="user-info">
+                                <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=150"
+                                    alt="User 2">
+                                <div>
+                                    <h4>Sarah Smith</h4>
+                                    <small>Verified Buyer</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star-half"></i>
+                            </div>
+                            <p class="testimonial-text">"Great prices and authentic products. I love my new smartwatch.
+                                Highly recommended for tech lovers!"</p>
+                            <div class="user-info">
+                                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150"
+                                    alt="User 3">
+                                <div>
+                                    <h4>Michael Brown</h4>
+                                    <small>Verified Buyer</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 14: Newsletter (New) -->
+            <section class="newsletter section">
+                <div class="container reveal">
+                    <div class="newsletter-content">
+                        <div class="newsletter-text">
+                            <h2>Subscribe To Our Newsletter</h2>
+                            <p>Get latest news, offers and discounts.</p>
+                        </div>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 15: Gallery (New) -->
+            <section class="gallery section">
+                <div class="container">
+                    <h2 class="section-title text-center">Follow Us On Instagram</h2>
+                    <div class="gallery-grid reveal">
+                        <div class="gallery-item">
+                            <img src="https://images.pexels.com/photos/577769/pexels-photo-577769.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                alt="Gallery 1">
+                            <div class="gallery-overlay"><i class="ph ph-instagram-logo"></i></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.pexels.com/photos/792345/pexels-photo-792345.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                alt="Gallery 2">
+                            <div class="gallery-overlay"><i class="ph ph-instagram-logo"></i></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.pexels.com/photos/341523/pexels-photo-341523.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                alt="Gallery 3">
+                            <div class="gallery-overlay"><i class="ph ph-instagram-logo"></i></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.pexels.com/photos/1037992/pexels-photo-1037992.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                alt="Gallery 4">
+                            <div class="gallery-overlay"><i class="ph ph-instagram-logo"></i></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.pexels.com/photos/3587478/pexels-photo-3587478.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                alt="Gallery 5">
+                            <div class="gallery-overlay"><i class="ph ph-instagram-logo"></i></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.pexels.com/photos/3182829/pexels-photo-3182829.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                alt="Gallery 6">
+                            <div class="gallery-overlay"><i class="ph ph-instagram-logo"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 16: FAQ (New) -->
+            <section class="faq section" id="faq">
+                <div class="container">
+                    <h2 class="section-title text-center">Frequently Asked Questions</h2>
+                    <div class="faq-container reveal">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How do I place an order?</h3>
+                                <i class="ph ph-caret-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Simply browse our products, add items to your cart, and proceed to checkout. You can
+                                    pay securely using credit card or PayPal.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>What is your return policy?</h3>
+                                <i class="ph ph-caret-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We offer a 30-day money-back guarantee. If you are not satisfied with your purchase,
+                                    you can return it within 30 days for a full refund.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Do you ship internationally?</h3>
+                                <i class="ph ph-caret-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, we ship to most countries worldwide. Shipping costs and delivery times vary by
+                                    location.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>How can I track my order?</h3>
+                                <i class="ph ph-caret-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Once your order ships, you will receive a tracking number via email. You can use this
+                                    to track your package on our website.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <i class="ph-fill ph-lightning logo-icon"></i>
+                        ELECTRO
+                    </a>
+                    <p>Elevate your lifestyle with our premium electronics collection.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                        <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ELECTRO. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="nav-logo">
+                <a href="#">
+                    <i class="ph-fill ph-lightning logo-icon"></i>
+                    ELECTRO
+                </a>
+            </div>
+            <button class="close-menu"><i class="ph ph-x"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#category">Category</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
